@@ -838,6 +838,7 @@ GameObject:
   - component: {fileID: 638575229}
   - component: {fileID: 638575228}
   - component: {fileID: 638575234}
+  - component: {fileID: 638575235}
   m_Layer: 8
   m_Name: Bekci
   m_TagString: Untagged
@@ -986,7 +987,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 638575227}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e34e1147fcc0d274c926b4d1fac0b2b9, type: 3}
   m_Name: 
@@ -994,6 +995,44 @@ MonoBehaviour:
   target: {fileID: 242876632}
   chaseSpeed: 3.5
   state: 0
+--- !u!114 &638575235
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 638575227}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0038c16c34866b4f9e25c9c0dc0f7e6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Behavior::Unity.Behavior.BehaviorGraphAgent
+  m_Graph: {fileID: -4734880055994167775, guid: 13b3a9337ee0efa49aef523250dd8541, type: 2}
+  m_BlackboardVariableOverridesList:
+  - rid: 575943237870813543
+  - rid: 575943237870813665
+  m_OriginalGraph: {fileID: -4734880055994167775, guid: 13b3a9337ee0efa49aef523250dd8541, type: 2}
+  m_IsInitialised: 0
+  m_IsStarted: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 575943237870813543
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1
+          m_Value1: 0
+        Name: Self
+        m_Value: {fileID: 638575227}
+    - rid: 575943237870813665
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 7725262719538429990
+          m_Value1: 11706718420394208692
+        Name: Target
+        m_Value: {fileID: 242876627}
 --- !u!1 &736454885
 GameObject:
   m_ObjectHideFlags: 0
